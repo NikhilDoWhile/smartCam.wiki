@@ -3,7 +3,6 @@ Using techniques of artificial intelligence and computer vision in the field of 
 
 ![](https://imgur.com/a/bNfIE)
 
-
 ## Introduction, Objective & Scope: 
 Larger portion of vehicles nowadays are equipped with dash cameras, which continuously record and store traffic. Also there are multiple cctv cameras placed along highways and other paths which are used by government and private organizations to monitor traffic activities, illegal activities etc. Also the self driving vehicles like of Tesla use camera and few other sensors for automating driving and parking. This helps in prevention of accidents, better utilization of resources, automation and could lead to monetary gains. We we use dash camera videos, relevant cctv footages and images to implement our model/algorithm.   
 
